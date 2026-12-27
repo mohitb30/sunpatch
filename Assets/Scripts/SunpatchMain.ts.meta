@@ -1,0 +1,107 @@
+- !<AssetImportMetadata/e7bcae66-5f32-40f6-beb3-d73fe859ed77>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> b98bb4ce-0bc5-463e-90c1-a86a95fff27f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> b98bb4ce-0bc5-463e-90c1-a86a95fff27f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0b51718f-6372-4edf-83d6-87e919e19f1c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0b51718f-6372-4edf-83d6-87e919e19f1c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6c211717-c931-4a19-9113-68d64b4ebf85
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    dial: false
+    floorGuess: false
+    glow: false
+    labels: false
+    latitude: false
+    opening: false
+    plantSpot: false
+    solid: false
+    strength: false
+    sunlight: false
+    timing: false
+    viewer: false
+    windowAnchor: false
+    windowCount: false
+    windowFacing: false
+    windowHeight: false
+    windowSill: false
+    windowSpacing: false
+    windowWidth: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - windowAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dial: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      plantSpot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      labels: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      viewer: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunlight: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      glow: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      solid: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      windowWidth: !<float> 110.000000
+      windowHeight: !<float> 190.000000
+      windowSill: !<float> 70.000000
+      windowCount: !<float> 3.000000
+      windowSpacing: !<float> 174.000000
+      windowFacing: !<float> 180.000000
+      latitude: 48.099998
+      floorGuess: !<float> -155.000000
+      strength: 0.950000
+      opening: true
+      timing: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"Scene"}'
+    - '// @input SceneObject windowAnchor {"hint":"On the wall under the middle of the window; its blue axis points into the room"}'
+    - '// @input SceneObject dial {"hint":"The little sky with the sun in it"}'
+    - '// @input SceneObject plantSpot {"hint":"Where the plant starts"}'
+    - '// @input AssignableType_1 labels {"hint":"The words"}'
+    - '// @input SceneObject viewer {"hint":"The eyes"}'
+    - '// @input Asset.Material sunlight {"hint":"Adds window light, with texture"}'
+    - '// @input Asset.Material glow {"hint":"Adds plain light, colours from the mesh"}'
+    - '// @input Asset.Material solid {"hint":"Solid things, colours from the mesh"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Window"}'
+    - '// @input float windowWidth = 95 {"hint":"Width of the glass in cm"}'
+    - '// @input float windowHeight = 195 {"hint":"Height of the glass in cm"}'
+    - '// @input float windowSill = 37 {"hint":"From the floor to the glass in cm"}'
+    - '// @input float windowCount = 3 {"hint":"Equal windows side by side; the anchor is under the middle one"}'
+    - '// @input float windowSpacing = 174 {"hint":"From the middle of one window to the middle of the next, in cm"}'
+    - '// @input float windowFacing = 180 {"hint":"Compass direction the window looks to: 180 is south"}'
+    - '// @input float latitude = 48.1 {"hint":"How far north the room is"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Start"}'
+    - '// @input float floorGuess = -155 {"hint":"Floor below the eyes in cm, until the glasses have seen it"}'
+    - '// @input float strength = 0.95 {"hint":"Strength of the light"}'
+    - '// @input bool opening = true {"hint":"Show the opening sweep"}'
+    - '// @input bool timing {"hint":"Write the time each step takes to the log"}'
+    - '// @ui {"widget":"group_end"}'

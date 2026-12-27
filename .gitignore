@@ -1,0 +1,16 @@
+Cache/
+Workspaces/
+PluginsUserPreferences/
+Plugins/
+Support/
+.run/
+.clad/
+.claude/
+.codex/
+.cursor/
+.vscode/
+.mcp.json
+.virtual-scene.json
+ls-live-instance.json*
+*.pem
+*.lock
